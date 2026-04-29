@@ -1,0 +1,54 @@
+{
+  "die": {
+    "width_um": 500,
+    "height_um": 500,
+    "technology_node_nm": 45
+  },
+  "cells": [
+    {"cell_id": "U1",  "cell_type": "BUF",  "x": 20,  "y": 30,  "width": 8,  "height": 12},
+    {"cell_id": "U2",  "cell_type": "BUF",  "x": 20,  "y": 80,  "width": 8,  "height": 12},
+    {"cell_id": "U3",  "cell_type": "INV",  "x": 20,  "y": 130, "width": 6,  "height": 12},
+    {"cell_id": "U4",  "cell_type": "AND2", "x": 80,  "y": 50,  "width": 10, "height": 12},
+    {"cell_id": "U5",  "cell_type": "OR2",  "x": 80,  "y": 120, "width": 10, "height": 12},
+    {"cell_id": "U6",  "cell_type": "AND2", "x": 150, "y": 50,  "width": 10, "height": 12},
+    {"cell_id": "U7",  "cell_type": "INV",  "x": 150, "y": 120, "width": 6,  "height": 12},
+    {"cell_id": "U8",  "cell_type": "OR2",  "x": 220, "y": 80,  "width": 10, "height": 12},
+    {"cell_id": "U9",  "cell_type": "AND2", "x": 220, "y": 150, "width": 10, "height": 12},
+    {"cell_id": "U10", "cell_type": "OR2",  "x": 290, "y": 110, "width": 10, "height": 12},
+    {"cell_id": "U11", "cell_type": "DFF",  "x": 350, "y": 60,  "width": 16, "height": 20},
+    {"cell_id": "U12", "cell_type": "DFF",  "x": 350, "y": 140, "width": 16, "height": 20},
+    {"cell_id": "U13", "cell_type": "DFF",  "x": 350, "y": 230, "width": 16, "height": 20},
+    {"cell_id": "U14", "cell_type": "AND2", "x": 420, "y": 100, "width": 10, "height": 12},
+    {"cell_id": "U15", "cell_type": "BUF",  "x": 420, "y": 180, "width": 8,  "height": 12},
+    {"cell_id": "U16", "cell_type": "OR2",  "x": 420, "y": 260, "width": 10, "height": 12},
+    {"cell_id": "U17", "cell_type": "BUF",  "x": 470, "y": 180, "width": 8,  "height": 12},
+    {"cell_id": "U18", "cell_type": "INV",  "x": 350, "y": 320, "width": 6,  "height": 12},
+    {"cell_id": "U19", "cell_type": "BUF",  "x": 80,  "y": 200, "width": 8,  "height": 12},
+    {"cell_id": "U20", "cell_type": "AND2", "x": 290, "y": 200, "width": 10, "height": 12}
+  ],
+  "nets": [
+    {"net_id": "n1",  "driver_cell": "U1",  "sink_cells": ["U4", "U5"]},
+    {"net_id": "n2",  "driver_cell": "U2",  "sink_cells": ["U4"]},
+    {"net_id": "n3",  "driver_cell": "U3",  "sink_cells": ["U5", "U19"]},
+    {"net_id": "n4",  "driver_cell": "U4",  "sink_cells": ["U6", "U7"]},
+    {"net_id": "n5",  "driver_cell": "U5",  "sink_cells": ["U8", "U9", "U19"]},
+    {"net_id": "n6",  "driver_cell": "U6",  "sink_cells": ["U8", "U12"]},
+    {"net_id": "n7",  "driver_cell": "U7",  "sink_cells": ["U9"]},
+    {"net_id": "n8",  "driver_cell": "U8",  "sink_cells": ["U10", "U13"]},
+    {"net_id": "n9",  "driver_cell": "U9",  "sink_cells": ["U10", "U18"]},
+    {"net_id": "n10", "driver_cell": "U10", "sink_cells": ["U11", "U20"]},
+    {"net_id": "n11", "driver_cell": "U11", "sink_cells": ["U14", "U16"]},
+    {"net_id": "n12", "driver_cell": "U12", "sink_cells": ["U14", "U18"]},
+    {"net_id": "n13", "driver_cell": "U13", "sink_cells": ["U16"]},
+    {"net_id": "n14", "driver_cell": "U14", "sink_cells": ["U15", "U20"]},
+    {"net_id": "n15", "driver_cell": "U15", "sink_cells": ["U17"]}
+  ],
+  "metal_stack": {
+    "M1": {"thickness_um": 0.10, "resistivity_ohm_um": 0.022, "min_width_um": 0.065, "min_spacing_um": 0.065},
+    "M2": {"thickness_um": 0.10, "resistivity_ohm_um": 0.022, "min_width_um": 0.070, "min_spacing_um": 0.070},
+    "M3": {"thickness_um": 0.14, "resistivity_ohm_um": 0.022, "min_width_um": 0.070, "min_spacing_um": 0.070},
+    "M4": {"thickness_um": 0.14, "resistivity_ohm_um": 0.022, "min_width_um": 0.140, "min_spacing_um": 0.140},
+    "M5": {"thickness_um": 0.28, "resistivity_ohm_um": 0.022, "min_width_um": 0.140, "min_spacing_um": 0.140},
+    "M6": {"thickness_um": 0.28, "resistivity_ohm_um": 0.022, "min_width_um": 0.400, "min_spacing_um": 0.400}
+  }
+}

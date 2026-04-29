@@ -1,0 +1,23 @@
+{
+  "deployment_name": "Automotive ECU — Engine Bay Mount",
+  "gravitational_vector": {
+    "direction_degrees": 270,
+    "description": "Gravity pulls leftward (chip mounted vertically, left edge faces ground)"
+  },
+  "vibration": {
+    "frequency_min_hz": 20,
+    "frequency_max_hz": 2000,
+    "dominant_axis_degrees": 0,
+    "amplitude_g": 5.0,
+    "description": "Broadband engine vibration per ISO 16750-3"
+  },
+  "temperature": {
+    "min_celsius": -40,
+    "max_celsius": 125,
+    "typical_celsius": 85,
+    "description": "AEC-Q100 Grade 1 temperature range"
+  },
+  "environment": "automotive",
+  "reliability_target_years": 15,
+  "notes": "Mounted on ECU PCB inside engine compartment. Subject to sustained vibration, wide temperature cycling, and gravitational sag from vertical mounting orientation."
+}
